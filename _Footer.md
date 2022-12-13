@@ -1,1 +1,2 @@
-Developer: Pranav Krishnamurthy, Email: pkrish19@outlook.com
+Developer: Pranav Krishnamurthy,   
+Email: pkrish19@outlook.com
